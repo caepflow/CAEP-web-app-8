@@ -1,0 +1,5 @@
+id: 3b88c435-5f3b-443a-b17b-38e33f77b75a
+name: Scenario
+type: scenario
+description: Example of scenario
+namespace: Ca.CaepFlow.Domain.Scenario
